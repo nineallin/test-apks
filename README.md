@@ -1,0 +1,17 @@
+# test-apks
+
+프로토타입 테스트 앱 APK (v1.0.0) 배포용 저장소입니다.
+
+## 다운로드
+
+| 앱 (한글명) | 패키지 ID | 파일 | 크기 | SHA-256 | 직접 다운로드 |
+| --- | --- | --- | ---: | --- | --- |
+| 영수증노트 | `com.receipttax.app` | `apk/receipt-note-v1.0.0.apk` | 3,893,405 bytes (3.71 MB) | `44f3ed983bb0443821d05701d12b1a55199edff662dde74e1747bfe81b5ffcd4` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/receipt-note-v1.0.0.apk) |
+| 구독가드 | `com.subguard.app` | `apk/sub-guard-v1.0.0.apk` | 4,214,394 bytes (4.02 MB) | `e91508f70465c0e9f57e24b7e2323a28a7f3c05c1e0f91a9ec3e32900bfc69bc` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/sub-guard-v1.0.0.apk) |
+| 펫케어노트 | `com.petcare.app` | `apk/pet-care-v1.0.0.apk` | 4,067,160 bytes (3.88 MB) | `5f993a024964b5cf615046e5c62a8f01ba1a8f4aabe1b1519e450c90bee0b454` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/pet-care-v1.0.0.apk) |
+| 포커스온 | `com.focustimer.app` | `apk/focus-on-v1.0.0.apk` | 4,623,222 bytes (4.41 MB) | `8a481c6968986929c3f1f6f4be47bf5e0dcbe615f641dff856922df2813e5c89` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/focus-on-v1.0.0.apk) |
+
+## 참고
+
+- 안드로이드 기기에서 위 링크를 열어 APK를 내려받아 설치할 수 있습니다. (출처 불명 앱 설치 허용 필요)
+- 모든 파일은 v1.0.0 프로토타입 테스트 빌드입니다.
