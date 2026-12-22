@@ -1,6 +1,6 @@
 # test-apks
 
-프로토타입 테스트 앱 APK (v1.0.0) 배포용 저장소입니다.
+프로토타입 테스트 앱 APK 배포용 저장소입니다. (대부분 v1.0.0, K-Table은 v1.1.0 피벗 빌드 포함)
 
 ## 다운로드
 
@@ -12,8 +12,10 @@
 | 포커스온 | `com.focustimer.app` | `apk/focus-on-v1.0.0.apk` | 4,623,222 bytes (4.41 MB) | `8a481c6968986929c3f1f6f4be47bf5e0dcbe615f641dff856922df2813e5c89` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/focus-on-v1.0.0.apk) |
 | 보증서금고 | `com.warrantyvault.app` | `apk/warranty-vault-v1.0.0.apk` | 4,122,663 bytes (3.93 MB) | `44dc678eedbcd93d727f6bc3033ed96def5781c49b18455eb5956386dc14dca5` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/warranty-vault-v1.0.0.apk) |
 | K-Table | `com.ktable.app` | `apk/k-table-v1.0.0.apk` | 3,977,778 bytes (3.79 MB) | `0b37a2b24d76c7b16cb3bb58a9ca5f9b718f51086c37037e59fa89dadfee76ca` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/k-table-v1.0.0.apk) |
+| K-Table v1.1.0 (피벗: 알레르기 경고 카드 · 원재료 체커) | `com.ktable.app` | `apk/k-table-v1.1.0.apk` | 3,976,413 bytes (3.79 MB) | `167a92d5004a804f76c15c643c280ca03f333875f5960df154e2872489bb06fd` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/k-table-v1.1.0.apk) |
 
 ## 참고
 
 - 안드로이드 기기에서 위 링크를 열어 APK를 내려받아 설치할 수 있습니다. (출처 불명 앱 설치 허용 필요)
-- 모든 파일은 v1.0.0 프로토타입 테스트 빌드입니다.
+- 모든 파일은 프로토타입 테스트 빌드입니다.
+- K-Table v1.1.0 (`versionCode 2`)은 v1.0.0에서 **외국인 오프라인 알레르기·식이 경고 카드 & 한국어 원재료 위험 성분 체커**로 피벗한 빌드입니다(패키지 ID 동일, INTERNET 권한 0개, 덮어쓰기 설치 호환).
