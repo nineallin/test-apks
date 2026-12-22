@@ -10,6 +10,8 @@
 | 구독가드 | `com.subguard.app` | `apk/sub-guard-v1.0.0.apk` | 4,214,394 bytes (4.02 MB) | `e91508f70465c0e9f57e24b7e2323a28a7f3c05c1e0f91a9ec3e32900bfc69bc` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/sub-guard-v1.0.0.apk) |
 | 펫케어노트 | `com.petcare.app` | `apk/pet-care-v1.0.0.apk` | 4,067,160 bytes (3.88 MB) | `5f993a024964b5cf615046e5c62a8f01ba1a8f4aabe1b1519e450c90bee0b454` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/pet-care-v1.0.0.apk) |
 | 포커스온 | `com.focustimer.app` | `apk/focus-on-v1.0.0.apk` | 4,623,222 bytes (4.41 MB) | `8a481c6968986929c3f1f6f4be47bf5e0dcbe615f641dff856922df2813e5c89` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/focus-on-v1.0.0.apk) |
+| 보증서금고 | `com.warrantyvault.app` | `apk/warranty-vault-v1.0.0.apk` | 4,122,663 bytes (3.93 MB) | `44dc678eedbcd93d727f6bc3033ed96def5781c49b18455eb5956386dc14dca5` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/warranty-vault-v1.0.0.apk) |
+| K-Table | `com.ktable.app` | `apk/k-table-v1.0.0.apk` | 3,977,778 bytes (3.79 MB) | `0b37a2b24d76c7b16cb3bb58a9ca5f9b718f51086c37037e59fa89dadfee76ca` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/k-table-v1.0.0.apk) |
 
 ## 참고
 
