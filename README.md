@@ -1,6 +1,6 @@
 # test-apks
 
-프로토타입 테스트 앱 APK 배포용 저장소입니다. (대부분 v1.0.0, K-Table v1.1.0·지출한눈 v1.0.1 포함)
+프로토타입 테스트 앱 APK 배포용 저장소입니다. (대부분 v1.0.0, K-Table v1.1.0·지출한눈 v1.0.2 포함)
 
 ## 다운로드
 
@@ -16,6 +16,7 @@
 | 입주증거 | `com.depositguard.app` | `apk/deposit-guard-v1.0.0.apk` | 4,436,765 bytes (4.23 MB) | `1f285ae92fab7f615a6af29fd66b4dc3b32dc2a138f68744c212fc9bdc755f29` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/deposit-guard-v1.0.0.apk) |
 | 지출한눈 | `com.expenseglance.app` | `apk/expense-glance-v1.0.0.apk` | 3,638,320 bytes (3.47 MB) | `580785640354513470ac913bf7c94a6341f1aa39699e30d490fd2cec8b9523fd` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.0.apk) |
 | 지출한눈 v1.0.1 (세금 카테고리·매일 지출·달력 여러 날 선택·자동 연체 추정·뒤로가기) | `com.expenseglance.app` | `apk/expense-glance-v1.0.1.apk` | 3,647,628 bytes (3.48 MB) | `4eca67b90610d37172ac6ddf9df0e1712827c3e2039b6a5b74fc000e114ef8a5` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.1.apk) |
+| 지출한눈 v1.0.2 (한눈에 통합 목록·보험 가입/만료일·패턴 잠금·남은 상환·납부 총액·상태 표기) | `com.expenseglance.app` | `apk/expense-glance-v1.0.2.apk` | 3,657,194 bytes (3.49 MB) | `95ea74f7004a923dc82e15a16d8c21031cf1658f6d26392e948a041306b5fc5f` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.2.apk) |
 
 ## 참고
 
@@ -25,3 +26,4 @@
 - 입주증거 (`com.depositguard.app`)는 전·월세 입주·퇴거 하자 증거를 **타임스탬프 + SHA-256 해시 봉인**으로 기록하고 입주 vs 퇴거 비교·증거 보고서(HTML/인쇄용)·JSON/CSV 내보내기를 제공하는 완전 오프라인 앱입니다 (INTERNET 권한 0개).
 - 지출한눈 (`com.expenseglance.app`)은 카드값·대출·월세·통신·구독·세금 등 매달 나가는 고정·주요 지출을 한눈에 보는 완전 오프라인 가계부 대시보드입니다 (INTERNET 권한 0개, 달력·타임라인·6개월 통계·대출·세금 현황·JSON/CSV 백업).
 - 지출한눈 **v1.0.1** (`versionCode 2`, 패키지·서명 동일 → 덮어쓰기 설치 호환)은 ① **세금** 카테고리 + 납부·상환기한/남은 세액, ② 카테고리 탭 시 이름 자동 입력, ③ 마지막 버튼 **완료** 통일, ④ **뒤로가기**(확인 대화상자 → 항목 모달 → 탭 기록 → 앱 종료), ⑤ **매일** 지출 유형(1일 금액 × 그 달 일수), ⑥ 달력 **여러 날 선택**(`customDays`, 선택 날짜에만 합산), ⑦ 통계 **예산 대비 순금액** 카드, ⑧ **연체 자동 추정**(세금 국세 가산세 3%+월 0.67%, 대출 약정+3%p·최고 12%, 카드값 최고 연 20%)을 추가하고 예산 입력칸 이중 테두리를 고친 빌드입니다. 기존 v1.0.0 localStorage 데이터는 그대로 유지됩니다.
+- 지출한눈 **v1.0.2** (`versionCode 3`, 패키지·서명 동일 → 덮어쓰기 설치 호환)은 ① 홈의 **곧 나갈 지출을 제거**하고 **이번 달 지출 항목** 하나로 통합(D-Day 배지·카테고리/상태 필터·한 번에 결제완료/완료 취소 버튼·연체 자동 추정 배지·탭하면 수정), ② 상태 표기 수정(결제일 전 **결제예정**, 지나면 **미납**, 완료 시 **완료**, 매일 항목은 이번 달 **진행중**·지난 달 **자동완료**·미래 달 결제예정), ③ 구독·보험 **가입일·만료일** 입력과 표시(만료 D-day, JSON/CSV 보존), ④ 3×3 **패턴 잠금**(기본 OFF, 솔트 SHA-256 해시만 저장, 잠금 화면·오답 피드백·5회 실패 시 30초 쿨다운·뒤로가기 우회 차단), ⑤ 통계 **남은 상환·납부 총액** 카드와 홈 남은 상환액 카드·행별 남은 금액 표시를 추가한 빌드입니다. 기존 v1.0.0/v1.0.1 localStorage 데이터는 그대로 유지됩니다.
