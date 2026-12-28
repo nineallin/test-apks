@@ -14,6 +14,7 @@
 | K-Table | `com.ktable.app` | `apk/k-table-v1.0.0.apk` | 3,977,778 bytes (3.79 MB) | `0b37a2b24d76c7b16cb3bb58a9ca5f9b718f51086c37037e59fa89dadfee76ca` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/k-table-v1.0.0.apk) |
 | K-Table v1.1.0 (피벗: 알레르기 경고 카드 · 원재료 체커) | `com.ktable.app` | `apk/k-table-v1.1.0.apk` | 3,976,413 bytes (3.79 MB) | `167a92d5004a804f76c15c643c280ca03f333875f5960df154e2872489bb06fd` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/k-table-v1.1.0.apk) |
 | 입주증거 | `com.depositguard.app` | `apk/deposit-guard-v1.0.0.apk` | 4,436,765 bytes (4.23 MB) | `1f285ae92fab7f615a6af29fd66b4dc3b32dc2a138f68744c212fc9bdc755f29` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/deposit-guard-v1.0.0.apk) |
+| 지출한눈 | `com.expenseglance.app` | `apk/expense-glance-v1.0.0.apk` | 3,638,320 bytes (3.47 MB) | `580785640354513470ac913bf7c94a6341f1aa39699e30d490fd2cec8b9523fd` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.0.apk) |
 
 ## 참고
 
@@ -21,3 +22,4 @@
 - 모든 파일은 프로토타입 테스트 빌드입니다.
 - K-Table v1.1.0 (`versionCode 2`)은 v1.0.0에서 **외국인 오프라인 알레르기·식이 경고 카드 & 한국어 원재료 위험 성분 체커**로 피벗한 빌드입니다(패키지 ID 동일, INTERNET 권한 0개, 덮어쓰기 설치 호환).
 - 입주증거 (`com.depositguard.app`)는 전·월세 입주·퇴거 하자 증거를 **타임스탬프 + SHA-256 해시 봉인**으로 기록하고 입주 vs 퇴거 비교·증거 보고서(HTML/인쇄용)·JSON/CSV 내보내기를 제공하는 완전 오프라인 앱입니다 (INTERNET 권한 0개).
+- 지출한눈 (`com.expenseglance.app`)은 카드값·대출·월세·통신·구독 등 매달 나가는 고정·주요 지출을 한눈에 보는 완전 오프라인 가계부 대시보드입니다 (INTERNET 권한 0개, 달력·타임라인·6개월 통계·대출 현황·JSON/CSV 백업).
