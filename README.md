@@ -18,6 +18,7 @@
 | 지출한눈 v1.0.1 (세금 카테고리·매일 지출·달력 여러 날 선택·자동 연체 추정·뒤로가기) | `com.expenseglance.app` | `apk/expense-glance-v1.0.1.apk` | 3,647,628 bytes (3.48 MB) | `4eca67b90610d37172ac6ddf9df0e1712827c3e2039b6a5b74fc000e114ef8a5` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.1.apk) |
 | 지출한눈 v1.0.2 (한눈에 통합 목록·보험 가입/만료일·패턴 잠금·남은 상환·납부 총액·상태 표기) | `com.expenseglance.app` | `apk/expense-glance-v1.0.2.apk` | 3,657,194 bytes (3.49 MB) | `95ea74f7004a923dc82e15a16d8c21031cf1658f6d26392e948a041306b5fc5f` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.2.apk) |
 | 지출한눈 v1.0.3 (세금 정보 대출형 레이아웃·금리(가산율)·결제완료 시 대출 원금/세금 잔액 자동 차감·결제수단+메모 표시) | `com.expenseglance.app` | `apk/expense-glance-v1.0.3.apk` | 3,659,909 bytes (3.49 MB) | `0604a034c019865f11bd1e19979ddf895869e95c69aa65da17b274ff0d65daec` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.3.apk) |
+| 지출한눈 v1.0.4 (구독 찾기 전용 페이지 — 카드 명세서 CSV 반복 결제 탐지·대표 구독 체크리스트·만기/납부기한 지난 달 자동 제외) | `com.expenseglance.app` | `apk/expense-glance-v1.0.4.apk` | 3,673,003 bytes (3.50 MB) | `679eca032fdee44730d617399fee1c8a107af8038103129a18e491c1188721bc` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.4.apk) |
 
 ## 참고
 
