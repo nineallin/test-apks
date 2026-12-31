@@ -1,6 +1,6 @@
 # test-apks
 
-프로토타입 테스트 앱 APK 배포용 저장소입니다. (대부분 v1.0.0, K-Table v1.1.0·지출콕 v1.0.7 포함)
+프로토타입 테스트 앱 APK 배포용 저장소입니다. (대부분 v1.0.0, K-Table v1.1.0·지출콕 v1.0.8 포함)
 
 ## 다운로드
 
@@ -22,6 +22,7 @@
 | 지출한눈 v1.0.5 (구독 찾기 샘플 삭제·실명세서 검증·해지하기 공식 링크·카드 명세서 지출 분석표 전용 페이지) | `com.expenseglance.app` | `apk/expense-glance-v1.0.5.apk` | 3,680,059 bytes (3.51 MB) | `4d60c7f7e0c322f1b8308399a929a61ce0e6edfa1f69597028ec9b81be8c5f3b` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.5.apk) |
 | 지출한눈 v1.0.6 (해지하기 링크 → 설치된 구독 앱 우선 실행 · 미설치 시 웹 브라우저 폴백 · 앱/웹 안내 문구) | `com.expenseglance.app` | `apk/expense-glance-v1.0.6.apk` | 3,683,142 bytes (3.51 MB) | `27687221ba6c4688694f0d70cfb194d27c725e6df2a319fac1d0b2b56bc3aa17` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/expense-glance-v1.0.6.apk) |
 | 지출콕 v1.0.7 (지출한눈 → 지출콕 리브랜딩 · 달력+체크 새 아이콘 · 라이나생명 해지 링크 제거 · 카드 승인 문자/알림 붙여넣기 자동 입력) | `com.expenseglance.app` | `apk/jichulkok-v1.0.7.apk` | 4,164,207 bytes (3.97 MB) | `60553b0118383b799dbe52dd720e29a4b5830fead2f9ef48eaa1f0be01e9b5b2` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/jichulkok-v1.0.7.apk) |
+| 지출콕 v1.0.8 (해지 버튼 이름 구분 `앱에서 해지`·`웹에서 해지`·`구독 관리` · 앱 홈 6종 해지 경로 안내 시트 · 설정 데이터 관리 쉬운 용어) | `com.expenseglance.app` | `apk/jichulkok-v1.0.8.apk` | 4,166,818 bytes (3.97 MB) | `991770afa17f0736e3a50fb58996627f0b83c8b131524b3b275cb72ecb87e7dc` | [다운로드](https://github.com/nineallin/test-apks/raw/main/apk/jichulkok-v1.0.8.apk) |
 
 ## 참고
 
@@ -36,3 +37,4 @@
 - 지출한눈 **v1.0.6** (`versionCode 7`, 패키지·서명 동일 → 덮어쓰기 설치 호환, **INTERNET 권한 0개 유지**)은 **해지하기 링크를 앱 우선 실행**으로 바꾼 빌드입니다 — 쿠팡(와우)·네이버플러스·유튜브 프리미엄·티빙·멜론·스포티파이·Google Play 구독(Play 스토어 정기 결제 센터 딥링크)은 설치된 앱을 먼저 열고, 미설치·실패 시 공식 https 페이지를 시스템 브라우저로 엽니다(Android 11+ 패키지 가시성 `<queries>` 선언, `openCancelLink` JS 브리지 + `shouldOverrideUrlLoading` 이중 안전장치). 넷플릭스·디즈니+·ChatGPT·Apple/iCloud·라이나생명은 앱 내 해지가 없어 웹 전용 안내로 유지합니다. 체크리스트·명세서 결과·한눈에 목록·수정 모달 안내 문구에 "앱으로 열기 (미설치 시 웹)" / "웹에서만 해지 가능"을 표시합니다. 기존 v1.0.0~v1.0.5 localStorage·기능은 그대로 유지됩니다.
 
 - 지출콕 **v1.0.7** (`versionCode 8`, 패키지 `com.expenseglance.app`·서명·localStorage 키 동일 → v1.0.0~v1.0.6 덮어쓰기 설치 호환, **INTERNET 권한 0개 · READ_SMS 권한 0개 유지**)은 ① 앱 표시명·제목·헤더·잠금화면·백업 파일명을 **지출콕**으로 바꾼 리브랜딩(기존 데이터 100% 유지), ② 달력+초록 체크 **새 런처 아이콘**(mipmap 5밀도·adaptive/round·스플래시 재생성, 설정 상단 브랜드 카드), ③ 해지 링크에서 **라이나생명(보험) 제거**(앱 우선 7종 + 웹 전용 4종 = 11종 유지), ④ **+ 추가 모달 상단 `문자/알림 붙여넣기`** — 복사한 카드 승인 문자·앱 알림(단건/여러 건)을 금액·가맹점·날짜·결제수단·카테고리로 자동 파싱해 미리보기·수정·원탭 추가(원문은 저장하지 않음).
+- 지출콕 **v1.0.8** (`versionCode 9`, 패키지·서명·localStorage 키·백업 스키마 동일 → v1.0.0~v1.0.7 덮어쓰기 설치 호환, **INTERNET 0 · READ_SMS 0 · RECEIVE_SMS 0 · `<queries>` 8개 패키지 유지**)는 ① **해지 버튼 이름을 여는 곳에 맞춰 구분** — 앱 홈에서 해지를 시작하는 6종(쿠팡 와우·네이버플러스·유튜브 프리미엄·티빙·멜론·스포티파이)은 **`앱에서 해지`**, 웹 전용 4종(넷플릭스·디즈니+·ChatGPT·Apple/iCloud)은 **`웹에서 해지`**, 바로 구독 관리로 이동하는 Google Play 구독은 **`구독 관리`**, ② 위 6종의 **`앱에서 해지`를 누르면 바로 나가지 않고 `#cancelGuideModal` 해지 경로 안내 시트**를 먼저 표시 — "앱 보안 정책상 해지 화면으로 바로 이동할 수 없어요. 앱이 열리면 아래 순서로 들어가 주세요." + 번호 매긴 단계(쿠팡: 마이쿠팡(하단 사람 아이콘) → 와우 멤버십 → 맨 아래로 스크롤 → 해지하기) + **`앱 열기`**(기존 `openCancelLink` 앱 우선 실행) · **`웹으로 열기`**(새 `openWebUrl` 브리지로 서비스 앱을 거치지 않고 시스템 브라우저로만 열기, 쿠팡은 "로그인 필요" 표시) · `닫기`/배경 탭/상단 X/Escape/뒤로가기(`__egHandleBack`)로 닫힘, ③ 설정 → 데이터 관리의 어려운 용어를 쉬운 말로 교체 — `JSON 백업 내보내기`→**`전체 백업 저장`**, `JSON 백업 불러오기`→**`백업 파일 복원`**, `CSV 내보내기`→**`엑셀표로 내보내기`**(부제에 `.json`/`.csv` 형식만 표시, 파일명·백업 스키마·기존 `.json`/`지출한눈` 백업 복원 100% 호환).
